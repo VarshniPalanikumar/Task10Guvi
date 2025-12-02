@@ -1,0 +1,28 @@
+{
+  "specs": {},
+  "functional_spec_count": {},
+  "testsuites": [
+    {
+      "cases": [
+        {
+          "classname": "Test.Test_Login",
+          "name": "test_title",
+          "developer": "-",
+          "test_description": "",
+          "status": "Failed",
+          "logs": "<ul style='list-style-type: none; padding: 0;'></ul>",
+          "details": "Message: AssertionError: Sorry its a wrong website\nassert 'Facebook \u2013 log in or sign up' == 'Swag Labs'\n  \n  - Swag Labs\n  + Facebook \u2013 log in or sign up\nDetails: start_browser = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"bcdc0964d42133fef08e62c90682a3bd\")>\n\n    def test_title(start_browser):\n        driver = start_browser\n        title=driver.title\n>       assert title==\"Swag Labs\",\"Sorry its a wrong website\"\nE       AssertionError: Sorry its a wrong website\nE       assert 'Facebook \u2013 log in or sign up' == 'Swag Labs'\nE         \nE         - Swag Labs\nE         + Facebook \u2013 log in or sign up\n\nTest\\Test_Login.py:4: AssertionError",
+          "functional_specifications": [],
+          "categories": []
+        }
+      ]
+    }
+  ],
+  "test_environment": "Development",
+  "timestamp": "01 Dec 2025, 19:02",
+  "img_url": "https://icon.icepanel.io/Technology/svg/pytest.svg",
+  "test_status": "complete",
+  "report_title": "pytest HTML Report",
+  "category_count": {},
+  "all_categories": []
+}

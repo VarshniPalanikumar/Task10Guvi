@@ -1,0 +1,28 @@
+{
+  "specs": {},
+  "functional_spec_count": {},
+  "testsuites": [
+    {
+      "cases": [
+        {
+          "classname": "Test.Test_Login",
+          "name": "test_validLogin",
+          "developer": "-",
+          "test_description": "",
+          "status": "Failed",
+          "logs": "<ul style='list-style-type: none; padding: 0;'></ul>",
+          "details": "Message: AttributeError: type object 'By' has no attribute 'Xpath'. Did you mean: 'XPATH'?\nDetails: start_browser = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"5e442ca25d41c1c347b507de7067aafe\")>\n\n    def test_validLogin(start_browser):\n        driver = start_browser\n>       driver.find_element(By.Xpath,\"//input[@id='user-name']\").send_keys(\"standard_user\")\n                            ^^^^^^^^\nE       AttributeError: type object 'By' has no attribute 'Xpath'. Did you mean: 'XPATH'?\n\nTest\\Test_Login.py:17: AttributeError",
+          "functional_specifications": [],
+          "categories": []
+        }
+      ]
+    }
+  ],
+  "test_environment": "Development",
+  "timestamp": "01 Dec 2025, 19:18",
+  "img_url": "https://icon.icepanel.io/Technology/svg/pytest.svg",
+  "test_status": "complete",
+  "report_title": "pytest HTML Report",
+  "category_count": {},
+  "all_categories": []
+}
